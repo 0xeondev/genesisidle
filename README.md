@@ -114,8 +114,8 @@ The same rules run in the game and on the server, and the server's result is the
 | The game in Telegram | [@GenesisIdleBot](https://t.me/GenesisIdleBot) |
 | Genesis Skyport in Telegram | [@GenesisSkyportBot](https://t.me/GenesisSkyportBot) |
 | Genesis Idle in Telegram | [t.me/genesisidle](https://t.me/genesisidle) |
-| Deep Ride in Telegram | [t.me/deepride](https://t.me/deepride) |
-| Bedrock Empire in Telegram | [t.me/bedrockempire](https://t.me/bedrockempire) |
+| Deep Ride in Telegram | [t.me/deepride](https://t.me/deepride), bot [@DeepRideBot](https://t.me/DeepRideBot) |
+| Bedrock Empire in Telegram | [t.me/bedrockempire](https://t.me/bedrockempire), bot [@BedrockEmpireBot](https://t.me/BedrockEmpireBot) |
 | X | [@GenesisIdle](https://x.com/GenesisIdle) |
 | YouTube | [@GenesisIdle](https://www.youtube.com/@GenesisIdle) |
 | TikTok | [@genesisidle](https://www.tiktok.com/@genesisidle) |
