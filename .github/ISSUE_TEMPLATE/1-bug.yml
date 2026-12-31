@@ -1,0 +1,48 @@
+name: Something is broken
+description: A mistake in the game or on the website
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for telling us. In the game, **Settings > Report a problem** does the same and sends a picture and the details of your device along.
+        Please leave out your player code, e-mail address and password: this page is public.
+  - type: dropdown
+    id: where
+    attributes:
+      label: Where
+      options:
+        - Telegram on a phone
+        - Telegram on a computer
+        - A browser on a phone
+        - A browser on a computer
+        - The website genesisidle.com
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened, and what did you expect
+      description: What did you do just before? Pictures and videos can be dropped in here.
+    validations:
+      required: true
+  - type: input
+    id: device
+    attributes:
+      label: Device
+      placeholder: Samsung Galaxy A57, Android 16, Telegram 12.3
+    validations:
+      required: true
+  - type: dropdown
+    id: often
+    attributes:
+      label: How often
+      options:
+        - Every time
+        - Now and then
+        - Once
+  - type: input
+    id: era
+    attributes:
+      label: Era or core level, if it matters
+      placeholder: Town, core level 10

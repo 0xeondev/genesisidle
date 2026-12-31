@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Something private
+    url: https://genesisidle.com/play?v=report
+    about: Your account, your points, or anything that is not for everybody to read. Only the team sees it.
+  - name: A security problem
+    url: https://github.com/0xeondev/genesisidle/security/policy
+    about: Please do not open a public issue. This page says how to tell us.
+  - name: News, events and gift codes
+    url: https://t.me/genesisidle
+    about: The official Telegram channel.

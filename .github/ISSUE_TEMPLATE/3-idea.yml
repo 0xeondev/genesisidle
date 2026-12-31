@@ -1,0 +1,14 @@
+name: An idea
+description: Something you missed while you were playing
+labels: [enhancement]
+body:
+  - type: textarea
+    id: missed
+    attributes:
+      label: What did you miss, or what got in your way
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: Your idea
