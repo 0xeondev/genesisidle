@@ -6,8 +6,8 @@ Thank you for looking. Players trust us with their islands, so we want to hear a
 
 **Please do not open a public issue.** Use one of these instead:
 
-1. [Report a vulnerability](https://github.com/0xeondev/genesisidle/security/advisories/new) on GitHub. Only the team can read it.
-2. The form on our website: [genesisidle.com/play?v=report](https://genesisidle.com/play?v=report). It reaches the team only. Leave a way to answer you.
+1. The form on our website: [genesisidle.com/play?v=report](https://genesisidle.com/play?v=report). It reaches the team only. Leave a way to answer you.
+2. The "Report a vulnerability" button on this repository's [Security tab](https://github.com/0xeondev/genesisidle/security), if you see one there. Only the team can read that, too.
 
 Tell us what you did, what happened, and what somebody could do with it. A short description is enough; we ask when something is missing. We are a small team, we read everything, and we tell you when it is fixed.
 
