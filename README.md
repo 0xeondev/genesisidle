@@ -1,184 +1,154 @@
 <p align="center">
-  <img src="docs/banner.jpg" alt="Genesis Idle: a world seen from orbit at sunrise, its night side covered in city lights, beside the line 'From a single spark, a civilization.'" width="100%">
+  <a href="https://genesisidle.com/genesis-idle?from=github"><img src="docs/banner.jpg" alt="Genesis Idle. A town on an island floats among planets in the evening light." width="100%"></a>
 </p>
 
-# Genesis Idle
+<h1 align="center">Genesis Idle</h1>
 
-**From a single spark, a civilization.**
+<p align="center">
+  <b>From a single spark, a civilization.</b><br>
+  A free idle civilization builder for Telegram and the browser, in 50 languages.
+</p>
 
-Genesis Idle is an idle civilization builder for the web and Telegram. You light the Spark Altar on an island of your own, leave the game running, and come back to something larger than you left. Behind the game sits a bigger plan: an ecosystem in which play, advertising revenue and on-chain ownership feed one another.
+<p align="center">
+  <a href="https://t.me/GenesisIdleBot/play?startapp=github"><img src="docs/play-telegram.svg" alt="Play in Telegram" height="54"></a>
+  &nbsp;
+  <a href="https://play.genesisidle.com/?from=github"><img src="docs/play-browser.svg" alt="Play in the browser" height="54"></a>
+</p>
 
-[Website](https://genesisidle.com)
+<p align="center">
+  <a href="https://genesisidle.com/?from=github">Website</a> &nbsp;·&nbsp;
+  <a href="https://genesisidle.com/genesis-idle?from=github#film">Film</a> &nbsp;·&nbsp;
+  <a href="https://genesisidle.com/whitepaper?from=github">Whitepaper</a> &nbsp;·&nbsp;
+  <a href="CHANGELOG.md">What is new</a> &nbsp;·&nbsp;
+  <a href="https://t.me/genesisidle">Telegram channel</a>
+</p>
 
-> **Status:** in development. The website is live. The game itself has not launched, and everything under [The ecosystem](#the-ecosystem) is a plan, not a released product.
-
-## Contents
-
-- [The game](#the-game)
-- [The ecosystem](#the-ecosystem)
-- [Roadmap](#roadmap)
-- [The website](#the-website)
-- [Working with this repository](#working-with-this-repository)
-- [Team](#team)
-- [Rights](#rights)
+> **Status:** open. The official start is 1 January 2027, and the first season begins the same day.
 
 ## The game
 
-### The idea
-
-Idle games are about time. So are civilizations. Genesis Idle is built on one quiet idea: small decisions, given enough time, become worlds.
-
-You plant. You leave. You return, and find something larger than you left behind.
-
-### The core loop
-
-1. **Light the altar.** Your island starts with a single building, the Spark Altar. Everything else grows around it.
-2. **Build and let it run.** Houses bring villagers. Woodcutters, quarries and fields keep producing while you are away.
-3. **Return.** Collect what has accumulated and spend it on new buildings and upgrades.
-4. **Raise the core.** The level of the core sets your era. Reach the next one and every building on the island transforms.
+You light a campfire on an island of your own. You build around it, leave it running, and come back to more than you left. Twelve eras later the same island is a colony in space.
 
 <p align="center">
-  <img src="docs/site-game.jpg" alt="The game section of the website, with the game's opening screen" width="100%">
+  <img src="docs/eras.jpg" alt="The same island in all twelve eras: Camp, Village, Town, Kingdom, Harbor, Renaissance, Industry, Modern City, Metropolis, Future City, Moon Base and Space Colony" width="100%">
 </p>
 
-### Four eras in season one
+### How it plays
 
-| Era | Name | Core | What changes |
-|---|---|---|---|
-| I | Village | Spark Altar | Timber, stone and the first houses around the altar. |
-| II | Town | Town Keep, from core level 4 | The altar becomes a keep. Stone mansions, windmills and a busier farm. |
-| III | Metropolis | Metro Tower, from core level 7 | Paved streets, towers and street lights that come on at dusk. |
-| IV | Star Age | Star Base, from core level 10 | Domes, landing pads and a cargo shuttle. |
+1. **Light the fire.** Your island starts with a campfire, the core of your civilization. Everything else grows around it.
+2. **Build and let it run.** Houses bring villagers. Lumberyards, quarries, fields, mills and mines keep producing while you are away.
+3. **Come back.** Collect what is waiting and spend it on buildings and upgrades.
+4. **Raise the core.** Its level sets your era. Every four levels a new one begins, and every building on the island changes with it.
 
-What comes after the Star Age belongs to later seasons and is not announced yet.
+### Twelve eras
+
+| | Era | Core | Core level |
+|--:|---|---|---|
+| 1 | Camp | Campfire | 1 to 4 |
+| 2 | Village | Spark Altar | 5 to 8 |
+| 3 | Town | Town Keep | 9 to 12 |
+| 4 | Kingdom | Royal Palace | 13 to 16 |
+| 5 | Harbor | Harbor Fort | 17 to 20 |
+| 6 | Renaissance | Renaissance Palace | 21 to 24 |
+| 7 | Industry | Factory Hub | 25 to 28 |
+| 8 | Modern City | City Hall | 29 to 32 |
+| 9 | Metropolis | Metro Tower | 33 to 36 |
+| 10 | Future City | Future Tower | 37 to 40 |
+| 11 | Moon Base | Moon Base | 41 to 44 |
+| 12 | Space Colony | Star Base | 45 to 48 |
+
+Three times on the way the island itself grows. After the last era the game does not end: buildings and the core can be mastered without limit.
+
+### More than numbers going up
+
+- **Villagers and a day that turns.** They work, stroll and sit on the benches you place. Night falls, the lamps come on, morning returns.
+- **A farm island** for your animals, joined to yours by a bridge.
+- **Quests, relics and goals.** New quests every day, week and month, and a chain of goals for each era.
+- **Seasons and events.** Thirty steps of rewards for everyone each month, a calendar, and something special every weekend.
+- **Ranks and leaderboards.** Rank comes from developing your island, not from paying.
+- **Islands to visit.** Tour other players' islands, leave them a star, and wake the Echo Isles drifting around your own.
+- **Pets, decorations and costumes.** They change how your island looks, never how it performs.
+- **Chat.** One room for the whole world and one for each language.
 
 <p align="center">
-  <img src="docs/site-eras.jpg" alt="The four eras, each with an in-game screenshot: Village, Town, Metropolis and Star Age" width="100%">
+  <img src="docs/phone.jpg" alt="Genesis Idle on a phone: the island, the build menu, an upgrade of the core that opens a new era, and the winter gift" width="100%">
 </p>
 
-### Island life
+### This winter
 
-Villagers and a day and night cycle, quests and relics, a farm island joined by a bridge, pets and decorations, island costumes, ranks and a leaderboard, other players' islands to visit, a mailbox and gift codes. The game is translated into 50 languages.
-
-### GTP
-
-GTP stands for Genesis Testnet Point. It is an in-game point with no monetary value. It comes only from rewarded ads a player chooses to watch, in the Telegram version of the game, and it does not buy a production advantage.
+Everybody who plays before 1 February 2027 gets the **Winter** costume and keeps it. Snow falls on the roofs, the trees and the rock below the island. Enter the gift code `GENESIS` in your mailbox for one more costume.
 
 <p align="center">
-  <img src="docs/site-gtp.jpg" alt="The GTP section of the website with the coin: a sun rising over the night side of a world" width="100%">
+  <img src="docs/winter.jpg" alt="A space colony in the Winter costume, covered in snow" width="100%">
 </p>
 
-## The ecosystem
+## GTP in plain words
 
-Genesis Idle is designed as the foundation of a wider ecosystem, not as a stand-alone game. The model has four parts.
+GTP stands for Genesis Testnet Point. It is a point in the game that records how much you have taken part during the testnet.
 
-| Part | The plan |
-|---|---|
-| **Points** | The in-game measure of progress. You earn them by building and by letting the city run. |
-| **Seasons** | Play is organised into seasons. Every season ends with rewards for its players. |
-| **Advertising** | The game is planned to carry advertising. That revenue is meant to flow back into the reward side, which is what closes the loop. |
-| **Crypto** | Planned integration with a blockchain: districts, landmarks and relics that can live on-chain, and token locking that pays a yield (APR) for the time tokens stay locked. |
+- **It has no monetary value.** It is not a token, it is not for sale, and it cannot be transferred.
+- **It comes only from rewarded ads you choose to watch**: in Telegram today, and in the browser with a free account as soon as ads open there. No ad ever starts by itself.
+- **It does not buy a lead.** It makes nothing faster and it does not raise your rank.
 
-### The loop
+Everything else about it, the limits and the formula included, is in the [whitepaper](https://genesisidle.com/whitepaper?from=github). Nothing in this repository is financial advice or an offer of any kind.
 
-```mermaid
-flowchart LR
-    A[Players build<br>and leave it running] --> B[Points]
-    B --> C[Season]
-    A --> D[Advertising]
-    D --> E[Ad revenue]
-    E --> F[Reward pool]
-    C --> G[Season-end rewards]
-    F --> G
-    G --> H[Lock tokens for yield<br>or own what you built]
-    H --> A
-```
+## Fair play
 
-The aim is a loop that keeps itself going. Play creates attention, attention brings advertising income, that income funds rewards, and rewards give players a reason to keep building.
-
-### Not announced yet
-
-- The chain, and whether a wallet is needed to play
-- The token, its supply, and the lock periods and rates
-- How long a season lasts and how rewards are shared
-- The platforms the game will run on
-- A launch date
-
-### A plain note on money
-
-Nothing in this repository is financial advice or an offer of any kind. The rewards, yields and advertising model described here are design goals. They may change, and none of them is a promise of profit.
+The same rules run in the game and on the server, and the server's result is the one that counts: a device cannot grant itself time, materials or points. A reward for an ad is given only when the ad network confirms it to the server directly. GTP, XP, ranks and places on the leaderboards are never for sale.
 
 ## Roadmap
 
-| Stage | State |
+| When | Phase | What happens |
+|---|---|---|
+| **Done** | Foundations | The game with its twelve eras, 50 languages, Genesis Skyport and the official channels. |
+| **Now** | Launch and testnet | Open in Telegram and in the browser. The game is balanced with real players, GTP is recorded, leaderboards, events and the first season run. |
+| **Next** | Token details | Published during the testnet, in an update of the whitepaper. |
+| **Later** | After the testnet | What was announced is carried out. The next games of Genesis Skyport open when they are ready. |
+
+## Official addresses
+
+| What | Address |
 |---|---|
-| Website | Live |
-| The game | In development |
-| Seasons and season-end rewards | Planned |
-| Advertising revenue loop | Planned |
-| On-chain ownership and token locking | Planned |
+| Website, home of all our games | [genesisidle.com](https://genesisidle.com/?from=github) |
+| The game in the browser | [play.genesisidle.com](https://play.genesisidle.com/?from=github) |
+| The game in Telegram | [@GenesisIdleBot](https://t.me/GenesisIdleBot) |
+| Genesis Skyport in Telegram | [@GenesisSkyportBot](https://t.me/GenesisSkyportBot) |
+| Telegram channel | [t.me/genesisidle](https://t.me/genesisidle) |
+| X | [@GenesisIdle](https://x.com/GenesisIdle) |
+| YouTube | [@GenesisIdle](https://www.youtube.com/@GenesisIdle) |
+| TikTok | [@genesisidle](https://www.tiktok.com/@genesisidle) |
 
-No dates have been announced.
+**Anything else is not us.** We never ask for a password, a wallet recovery phrase or a payment in a message. The game has no download: no APK, no installer, no "airdrop" page.
 
-## The website
+## Help, bugs and ideas
 
-This repository holds the site at [genesisidle.com](https://genesisidle.com), exactly as it is deployed.
+- **Something is broken?** "Report a problem" in the game's settings sends a picture along. Or [open an issue](https://github.com/0xeondev/genesisidle/issues/new/choose) here.
+- **A word is wrong in your language?** There is a [form for that](https://github.com/0xeondev/genesisidle/issues/new/choose) too. The game speaks 50 languages and native eyes help most.
+- **A security problem?** Please read [SECURITY.md](SECURITY.md) first and do not open a public issue.
+- Everything else: [SUPPORT.md](SUPPORT.md).
 
-<p align="center">
-  <img src="docs/site-hero.jpg" alt="The top of the Genesis Idle website" width="100%">
-</p>
-
-### How it is built
-
-- **No framework and no build step.** One HTML page, one stylesheet, one script.
-- **Fast and sharp.** Backgrounds are pre-rendered images in sizes up to 4K, picked by the browser for the screen, images below the fold load lazily, and decorative animation pauses when it is off screen.
-- **Works on a phone.** One-row header with a menu panel; cards fall to two columns and then one on narrow screens.
-- **Keyboard and screen-reader friendly.** Skip link, visible focus, and text alternatives for every picture that carries meaning.
-- **Respects reduced motion.** With that system setting on, nothing loops, the coin is a still image, and nothing is hidden.
-- **Locked down.** A strict Content-Security-Policy with no inline scripts or styles, plus HSTS and related headers.
-- **Search and sharing.** Canonical URL, Open Graph and Twitter cards, structured data, sitemap, and a real 404 page.
-
-<p align="center">
-  <img src="docs/site-mobile.jpg" alt="The website on a phone" width="320">
-</p>
-
-## Working with this repository
+## This repository
 
 | Path | What it is |
 |---|---|
-| `site/` | The static site: `index.html`, `assets/site.css`, `assets/site.js`, backgrounds, game screenshots and the coin under `assets/`, icons, the share image, `404.html`, `robots.txt`, `sitemap.xml` and `_headers`. |
-| `wrangler.jsonc` | Cloudflare Workers static-assets configuration: the six domains, 404 handling, and the account the site belongs to. |
-| `docs/` | Images used in this README. |
+| [`site/`](site) | The website [genesisidle.com](https://genesisidle.com/?from=github) as it is deployed: plain files, no framework. The film is left out because of its size. |
+| [`CHANGELOG.md`](CHANGELOG.md) | Everything players can notice, release by release. |
+| [`docs/`](docs) | The pictures on this page, and the licences of the fonts. |
+| [`wrangler.jsonc`](wrangler.jsonc) | How the website is served on Cloudflare. |
 
-### Preview locally
-
-Paths in the site are root-relative, so serve the folder instead of opening the file:
+To look at the website on your own computer:
 
 ```
 npx wrangler dev
 ```
 
-or, without Node.js:
-
-```
-python -m http.server --directory site
-```
-
-### Deploy
-
-You need Node.js and access to the Cloudflare account that owns the domains.
-
-```
-npx wrangler deploy
-```
-
-The account is pinned in `wrangler.jsonc`, so Wrangler refuses to deploy anywhere else.
+The source code of the game and of its server is not published. A game that hands out points has to keep its checks to itself, and open code would make look-alike sites easier to build. If you meet a copy of the game anywhere else, it is not ours; please tell us.
 
 ## Team
 
-- [@0xeondev](https://github.com/0xeondev) — founder
-- [@sicilth13-bot](https://github.com/sicilth13-bot) — contributor
+- [@0xeondev](https://github.com/0xeondev), founder
+- [@sicilth13-bot](https://github.com/sicilth13-bot), developer
 
 ## Rights
 
-© Genesis Idle. All rights reserved. This repository is public so the work can be seen; no license is granted to copy or reuse the code, design or text.
+© 2026-2027 Genesis Idle. All rights reserved, see [LICENSE.md](LICENSE.md). This repository is public so that the work can be seen and talked about; it is not open source.

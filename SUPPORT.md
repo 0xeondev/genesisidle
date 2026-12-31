@@ -1,6 +1,6 @@
 # Help
 
-| | |
+| What | Where |
 |---|---|
 | **The game does something wrong** | In the game: Settings, "Report a problem". A picture and the details of your device go along. Or [open an issue](https://github.com/0xeondev/genesisidle/issues/new/choose). |
 | **An idea, or a wrong word in your language** | [Open an issue](https://github.com/0xeondev/genesisidle/issues/new/choose) and choose the form that fits. |
