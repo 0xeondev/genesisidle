@@ -535,6 +535,7 @@ h1,h2,h3,p{margin:0}
 @media (hover:hover){.sk-made-pic:hover img{transform:scale(1.03)}}
 .sk-made-in{display:flex;flex-direction:column;gap:15px;padding:24px 28px 28px}.sk-made h3{font:700 23px/1.2 var(--font-display)}.sk-made p{color:#d9d6e6}
 .sk-made .sk-facts li{background:rgba(0,0,0,.25)}
+.sk-follow{align-self:flex-start;display:inline-flex;align-items:center;gap:9px;min-height:46px;padding:9px 20px;border-radius:var(--r-pill);background:linear-gradient(#2fa9e6,#1a86c8);color:#fff;font:600 15px/1.2 var(--font-display);text-decoration:none;transition:filter var(--t-fast) ease}.sk-follow:hover{color:#fff;filter:brightness(1.1)}.sk-follow svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
 .sk-made-shots{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:3px}.sk-made-shots img{display:block;width:100%;height:auto;border-radius:14px}
 
 /* News, the project */

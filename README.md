@@ -23,7 +23,7 @@
   <a href="https://t.me/genesisidle">Telegram channel</a>
 </p>
 
-> **Status:** open. The official start is 1 January 2027, and the first season begins the same day.
+> **Status:** open since 1 January 2027. The first season has begun.
 
 ## The game
 
@@ -113,7 +113,9 @@ The same rules run in the game and on the server, and the server's result is the
 | The game in the browser | [play.genesisidle.com](https://play.genesisidle.com/?from=github) |
 | The game in Telegram | [@GenesisIdleBot](https://t.me/GenesisIdleBot) |
 | Genesis Skyport in Telegram | [@GenesisSkyportBot](https://t.me/GenesisSkyportBot) |
-| Telegram channel | [t.me/genesisidle](https://t.me/genesisidle) |
+| Genesis Idle in Telegram | [t.me/genesisidle](https://t.me/genesisidle) |
+| Deep Ride in Telegram | [t.me/deepride](https://t.me/deepride) |
+| Bedrock Empire in Telegram | [t.me/bedrockempire](https://t.me/bedrockempire) |
 | X | [@GenesisIdle](https://x.com/GenesisIdle) |
 | YouTube | [@GenesisIdle](https://www.youtube.com/@GenesisIdle) |
 | TikTok | [@genesisidle](https://www.tiktok.com/@genesisidle) |
