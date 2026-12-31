@@ -2,83 +2,66 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Whitepaper — Genesis Idle</title>
-<meta name="description" content="How Genesis Idle works: the game and its four eras, Genesis Testnet Points (GTP), how the project is funded, fair play, the roadmap and the official channels.">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Whitepaper: Genesis Idle</title>
+<meta name="description" content="How Genesis Idle works: the game and its twelve eras, Genesis Testnet Points (GTP), how the project is funded, fair play, the roadmap and the official channels.">
 <meta name="theme-color" content="#04050c">
+<meta name="color-scheme" content="dark">
+<meta name="skyport" content="b39cf68">
 <link rel="canonical" href="https://genesisidle.com/whitepaper">
-
 <meta property="og:type" content="article">
-<meta property="og:site_name" content="Genesis Idle">
+<meta property="og:site_name" content="Genesis Skyport">
 <meta property="og:url" content="https://genesisidle.com/whitepaper">
-<meta property="og:title" content="Whitepaper — Genesis Idle">
-<meta property="og:description" content="How Genesis Idle works: the game and its four eras, Genesis Testnet Points (GTP), how the project is funded, fair play, the roadmap and the official channels.">
-<meta property="og:image" content="https://genesisidle.com/og.png">
+<meta property="og:title" content="Whitepaper: Genesis Idle">
+<meta property="og:description" content="How Genesis Idle works: the game and its twelve eras, Genesis Testnet Points (GTP), how the project is funded, fair play, the roadmap and the official channels.">
+<meta property="og:image" content="https://genesisidle.com/share.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="A world seen from orbit at sunrise, its night side covered in city lights.">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Whitepaper — Genesis Idle">
-<meta name="twitter:description" content="How Genesis Idle works: the game and its four eras, Genesis Testnet Points (GTP), how the project is funded, fair play, the roadmap and the official channels.">
-<meta name="twitter:image" content="https://genesisidle.com/og.png">
-
 <link rel="icon" href="/favicon.ico" sizes="32x32">
+<link rel="icon" href="/assets/brand/skyport-192.png?v=2546e941" type="image/png" sizes="192x192">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="manifest" href="/site.webmanifest">
-
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Unbounded:wght@400;600;800&amp;family=Space+Grotesk:wght@400;500;600&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap">
-<link rel="preload" as="image" type="image/webp" href="/assets/bg/hero-1440.webp" imagesrcset="/assets/bg/hero-1440.webp 1440w, /assets/bg/hero-2560.webp 2560w, /assets/bg/hero-3840.webp 3840w" imagesizes="100vw" media="(min-width: 900px)">
-<link rel="stylesheet" href="/assets/site.css">
-
-<script src="/assets/site.js" defer></script>
+<link rel="preload" as="font" type="font/woff2" href="/assets/font/unbounded.woff2?v=b769316e" crossorigin>
+<link rel="preload" as="font" type="font/woff2" href="/assets/font/grotesk.woff2?v=73c21510" crossorigin>
+<link rel="stylesheet" href="/assets/site.css?v=00b84aff">
+<script src="/assets/first.js?v=50aeab25"></script>
+<script src="/assets/site.js?v=ba2a8aef" defer></script>
 </head>
-<body>
-<a class="gi-skip" href="#main">Skip to content</a>
+<body class="p-paper">
 <div class="gi-page" id="top">
-
-<div class="gi-sky" aria-hidden="true">
-  <img class="gi-sky-img" src="/assets/bg/sky-1280.webp" srcset="/assets/bg/sky-1280.webp 1280w, /assets/bg/sky-2560.webp 2560w, /assets/bg/sky-3840.webp 3840w" sizes="100vw" width="2560" height="1600" alt="" decoding="async">
-</div>
-
+<div class="gi-sky" aria-hidden="true"><img class="gi-sky-img" src="/assets/bg/sky-1280.webp?v=11bc1af2" srcset="/assets/bg/sky-1280.webp?v=11bc1af2 1280w, /assets/bg/sky-2560.webp?v=31b76db0 2560w, /assets/bg/sky-3840.webp?v=9cc5e9d7 3840w" sizes="100vw" width="2560" height="1600" alt="" decoding="async"></div>
+<a class="gi-skip" href="#main">Skip to content</a>
 <header class="gi-header">
   <div class="gi-header-in">
-    <a class="gi-brand" href="/">
-      <img src="/assets/coin/gtp-coin-96.png" width="34" height="34" alt="">
-      <span class="gi-brand-name">GENESIS IDLE</span>
-    </a>
+    <a class="sk-brand " href="/"><img src="/assets/brand/skyport-mark.webp?v=0d722319" width="44" height="44" alt=""><span><small>GENESIS</small>SKYPORT</span></a>
     <nav class="gi-nav" aria-label="Main">
-      <button class="gi-menu-btn" type="button" aria-expanded="false" aria-controls="gi-menu" aria-label="Open menu">
-        <svg class="gi-bars" width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="M3 6h14M3 10h14M3 14h14"></path></svg>
-        <svg class="gi-x" width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="M5 5l10 10M15 5L5 15"></path></svg>
-      </button>
       <ul class="gi-nav-links" id="gi-menu">
-        <li><a href="/#game">The game</a></li>
-        <li><a href="/#eras">Eras</a></li>
-        <li><a href="/#life">Island life</a></li>
-        <li><a href="/#gtp">GTP</a></li>
-        <li><a href="/#faq">FAQ</a></li>
+        <li><a href="/">Games</a></li>
+        <li><a href="/genesis-idle">Genesis Idle</a></li>
+        <li><a href="/play?v=news">News</a></li>
+        <li><a href="/#project">Project</a></li>
         <li><a href="/whitepaper" aria-current="page">Whitepaper</a></li>
+        
       </ul>
-      <span class="gi-soon gi-soon--sm gi-nav-cta">Coming soon</span>
+      <a class="gi-btn gi-btn--primary gi-btn--sm" href="/play" data-launch>Play</a>
+      <button class="gi-menu-btn" type="button" aria-expanded="false" aria-controls="gi-menu" data-open="Open menu" data-shut="Close menu" aria-label="Open menu"><svg viewBox="0 0 24 24" aria-hidden="true" class="gi-bars"><path d="M4 7h16M4 12h16M4 17h16"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" class="gi-x"><path d="m6 6 12 12M18 6 6 18"/></svg></button>
     </nav>
   </div>
 </header>
-
 <div class="wp-progress" aria-hidden="true"><span id="wp-progress-bar"></span></div>
 <main class="gi-main" id="main">
 <article class="wp">
 
   <header class="wp-cover">
-    <img class="wp-cover-img" src="/assets/bg/hero-1440.webp" srcset="/assets/bg/hero-1440.webp 1440w, /assets/bg/hero-2560.webp 2560w, /assets/bg/hero-3840.webp 3840w" sizes="(max-width: 1560px) 100vw, 1560px" width="2560" height="1600" alt="" decoding="async" fetchpriority="high">
+    <img class="wp-cover-img" src="/assets/bg/hero-1440.webp?v=f136cf69" srcset="/assets/bg/hero-1440.webp?v=f136cf69 1440w, /assets/bg/hero-2560.webp?v=721c0d2e 2560w, /assets/bg/hero-3840.webp?v=751dd8dc 3840w" sizes="(max-width: 1560px) 100vw, 1560px" width="2560" height="1600" alt="" decoding="async" fetchpriority="high">
     <div class="wp-cover-in">
       <p class="wp-kicker">Whitepaper</p>
       <h1 class="wp-title">Genesis Idle</h1>
       <p class="wp-lead">A free idle civilization builder for Telegram and the web, and the testnet that comes with it.</p>
       <dl class="wp-meta">
-        <div><dt>Version</dt><dd>0.1</dd></div>
-        <div><dt>Published</dt><dd>26 November 2026</dd></div>
+        <div><dt>Version</dt><dd>0.5</dd></div>
+        <div><dt>Updated</dt><dd>30 December 2026</dd></div>
         <div><dt>Edition</dt><dd>Testnet</dd></div>
       </dl>
       <div class="wp-cover-actions">
@@ -89,10 +72,10 @@
   </header>
 
   <dl class="wp-glance" aria-label="At a glance">
-    <div><dt>Where it runs</dt><dd>Telegram first, then the web</dd></div>
-    <div><dt>Price</dt><dd>Free. Nothing is sold</dd></div>
+    <div><dt>Where it runs</dt><dd>Telegram and the web</dd></div>
+    <div><dt>Price</dt><dd>Free, with an optional store</dd></div>
     <div><dt>Languages</dt><dd>50</dd></div>
-    <div><dt>Eras</dt><dd>Four, village to Star Age</dd></div>
+    <div><dt>Eras</dt><dd>Twelve, camp to space colony</dd></div>
     <div><dt>Where GTP comes from</dt><dd>Rewarded ads only</dd></div>
   </dl>
 
@@ -116,8 +99,9 @@
 
       <section id="summary">
         <h2><span class="wp-n">01</span>Summary</h2>
-        <p class="wp-intro">Genesis Idle is an idle civilization builder. You begin with one island and a Spark Altar, and you grow that island through four eras, from a village to a star base.</p>
-        <p>The game opens first inside Telegram; a web version follows. It is free. It sells nothing to players, and nothing in it can be bought to get ahead.</p>
+        <p class="wp-intro">Genesis Idle is an idle civilization builder. You begin with one island and a campfire, and you grow that island through twelve eras, from a camp to a colony in space.</p>
+        <p>The game is played in Telegram and in a web browser. It is free, from the first era to the last. In Telegram there is an optional store: costumes, chat frames, a season ticket and a limited number of Spark Shards. GTP, XP and ranks are not for sale.</p>
+        <p>Genesis Idle is the first open game of <a href="/">Genesis Skyport</a>, the place where all games of the team are found. The games are independent: none of them asks a player to play another one.</p>
         <p>During the testnet, players collect Genesis Testnet Points (GTP), a record of how much they have taken part. This paper explains how the game works, what GTP is and is not, how the project pays for itself, how play is kept fair, and what comes next.</p>
         <p class="wp-note">This is a living document. It describes the game as it is being built and will be updated during the testnet. Every change is listed at the end.</p>
       </section>
@@ -125,28 +109,24 @@
       <section id="the-game">
         <h2><span class="wp-n">02</span>The game</h2>
         <h3>Your island</h3>
-        <p>You place buildings on your island: lumberyards, quarries, fields, mills, mines, markets, houses and storehouses. Each one produces on its own. You collect what they make, spend it on upgrades, and raise the core of the island to unlock more.</p>
+        <p>You place buildings on your island: lumberyards, quarries, fields, mills, mines, markets, houses and storehouses. Each one produces on its own. You collect what they make, spend it on upgrades, and raise the core of the island, which begins as a campfire, to unlock more.</p>
         <p>The island keeps working while you are away. Buildings store what they produce until you return, so a few visits a day are enough. There is no need to keep the game open.</p>
 
-        <h3>Four eras</h3>
-        <p>Each era changes how the whole island looks and what its buildings are. Early levels take minutes; later ones take hours.</p>
+        <h3>Twelve eras</h3>
+        <p>The core has 48 levels; every four of them begin a new era. Each era changes how the whole island looks and what its buildings are, and three times on the way the island itself grows. Early levels take minutes; later ones take hours.</p>
         <ol class="wp-eras">
-          <li>
-            <img src="/assets/game/era-1-520.webp" srcset="/assets/game/era-1-520.webp 520w, /assets/game/era-1-920.webp 920w" sizes="(max-width: 700px) 100vw, 440px" width="920" height="680" alt="A small green island with red-roofed cottages, a barn and fields around a stone altar." loading="lazy" decoding="async">
-            <div class="wp-era-txt"><span class="wp-era-n">I</span><h4>Village</h4><p class="wp-era-core">Core 1 to 3</p><p>The Spark Altar and the first houses, fields and workshops.</p></div>
-          </li>
-          <li>
-            <img src="/assets/game/era-2-520.webp" srcset="/assets/game/era-2-520.webp 520w, /assets/game/era-2-920.webp 920w" sizes="(max-width: 700px) 100vw, 440px" width="920" height="680" alt="A larger island with a keep at its centre, stone houses, windmills and barns." loading="lazy" decoding="async">
-            <div class="wp-era-txt"><span class="wp-era-n">II</span><h4>Town</h4><p class="wp-era-core">Core 4 to 6</p><p>A walled town with barns, mills and workshops.</p></div>
-          </li>
-          <li>
-            <img src="/assets/game/era-3-520.webp" srcset="/assets/game/era-3-520.webp 520w, /assets/game/era-3-920.webp 920w" sizes="(max-width: 700px) 100vw, 440px" width="920" height="680" alt="A paved island at dusk with office towers, apartment blocks and lit street lamps." loading="lazy" decoding="async">
-            <div class="wp-era-txt"><span class="wp-era-n">III</span><h4>Metropolis</h4><p class="wp-era-core">Core 7 to 9</p><p>Towers, factories and a city that lights up at night.</p></div>
-          </li>
-          <li>
-            <img src="/assets/game/era-4-520.webp" srcset="/assets/game/era-4-520.webp 520w, /assets/game/era-4-920.webp 920w" sizes="(max-width: 700px) 100vw, 440px" width="920" height="680" alt="A metal-decked island with domes, solar arrays and landing pads around a white beacon." loading="lazy" decoding="async">
-            <div class="wp-era-txt"><span class="wp-era-n">IV</span><h4>Star Age</h4><p class="wp-era-core">Core 10</p><p>A star base, and the start of the endless game.</p></div>
-          </li>
+          <li><img src="/assets/era/01-720.webp?v=41bfe6ba" width="720" height="405" alt="" loading="lazy" decoding="async"><div class="wp-era-txt"><span class="wp-era-n">1</span><h4>Camp</h4><p class="wp-era-core">Campfire · core 1 to 4</p></div></li>
+          <li><img src="/assets/era/02-720.webp?v=08357c2c" width="720" height="405" alt="" loading="lazy" decoding="async"><div class="wp-era-txt"><span class="wp-era-n">2</span><h4>Village</h4><p class="wp-era-core">Spark altar · core 5 to 8</p></div></li>
+          <li><img src="/assets/era/03-720.webp?v=4be7e8d9" width="720" height="405" alt="" loading="lazy" decoding="async"><div class="wp-era-txt"><span class="wp-era-n">3</span><h4>Town</h4><p class="wp-era-core">Town keep · core 9 to 12</p></div></li>
+          <li><img src="/assets/era/04-720.webp?v=487f8ba8" width="720" height="405" alt="" loading="lazy" decoding="async"><div class="wp-era-txt"><span class="wp-era-n">4</span><h4>Kingdom</h4><p class="wp-era-core">Royal palace · core 13 to 16</p></div></li>
+          <li><img src="/assets/era/05-720.webp?v=72e9e21e" width="720" height="405" alt="" loading="lazy" decoding="async"><div class="wp-era-txt"><span class="wp-era-n">5</span><h4>Harbor</h4><p class="wp-era-core">Harbor fort · core 17 to 20</p></div></li>
+          <li><img src="/assets/era/06-720.webp?v=dac81416" width="720" height="405" alt="" loading="lazy" decoding="async"><div class="wp-era-txt"><span class="wp-era-n">6</span><h4>Renaissance</h4><p class="wp-era-core">Renaissance palace · core 21 to 24</p></div></li>
+          <li><img src="/assets/era/07-720.webp?v=f0acdf48" width="720" height="405" alt="" loading="lazy" decoding="async"><div class="wp-era-txt"><span class="wp-era-n">7</span><h4>Industry</h4><p class="wp-era-core">Factory hub · core 25 to 28</p></div></li>
+          <li><img src="/assets/era/08-720.webp?v=29ea1584" width="720" height="405" alt="" loading="lazy" decoding="async"><div class="wp-era-txt"><span class="wp-era-n">8</span><h4>Modern City</h4><p class="wp-era-core">City hall · core 29 to 32</p></div></li>
+          <li><img src="/assets/era/09-720.webp?v=bc894b5e" width="720" height="405" alt="" loading="lazy" decoding="async"><div class="wp-era-txt"><span class="wp-era-n">9</span><h4>Metropolis</h4><p class="wp-era-core">Metro tower · core 33 to 36</p></div></li>
+          <li><img src="/assets/era/10-720.webp?v=634a1e08" width="720" height="405" alt="" loading="lazy" decoding="async"><div class="wp-era-txt"><span class="wp-era-n">10</span><h4>Future City</h4><p class="wp-era-core">Future tower · core 37 to 40</p></div></li>
+          <li><img src="/assets/era/11-720.webp?v=4b5a2ff2" width="720" height="405" alt="" loading="lazy" decoding="async"><div class="wp-era-txt"><span class="wp-era-n">11</span><h4>Moon Base</h4><p class="wp-era-core">Moon base · core 41 to 44</p></div></li>
+          <li><img src="/assets/era/12-720.webp?v=82b1443d" width="720" height="405" alt="" loading="lazy" decoding="async"><div class="wp-era-txt"><span class="wp-era-n">12</span><h4>Space Colony</h4><p class="wp-era-core">Star base · core 45 to 48</p></div></li>
         </ol>
         <p>After the last era the game does not end: buildings and the core can be mastered without limit.</p>
 
@@ -155,13 +135,15 @@
           <div><dt>A farm island</dt><dd>Animals on a second island, joined to yours by a bridge.</dd></div>
           <div><dt>Quests</dt><dd>New ones every day, week and month, and a chain of goals for each era.</dd></div>
           <div><dt>Relics</dt><dd>Found on the island and equipped, each with a small bonus.</dd></div>
-          <div><dt>Ranks and a leaderboard</dt><dd>Rank comes from developing your island.</dd></div>
+          <div><dt>Ranks and leaderboards</dt><dd>Rank comes from developing your island. GTP and the stars other players give have boards of their own.</dd></div>
           <div><dt>Pets, decorations, costumes</dt><dd>They change how the island looks, not how it performs.</dd></div>
-          <div><dt>Other islands</dt><dd>Visit other players, read your mailbox, redeem gift codes.</dd></div>
+          <div><dt>Other islands</dt><dd>Visit other players and leave them a star, read your mailbox, redeem gift codes.</dd></div>
+          <div><dt>Season and events</dt><dd>A season every month with thirty steps of rewards for everyone, a calendar, and something special every weekend.</dd></div>
+          <div><dt>Chat</dt><dd>One room for everybody and one for each language of the game.</dd></div>
         </dl>
 
         <h3>Spark Shards</h3>
-        <p>Spark Shards are the in-game helper currency. They speed up construction and pay for a few extras such as relic scans and pets. They come from quests, chests, ranks and rewarded ads. They cannot be bought.</p>
+        <p>Spark Shards are the in-game helper currency. They speed up construction, make up material you are short of, and pay for a few extras such as relic scans and pets. They come from quests, chests, ranks, the season and rewarded ads. In Telegram a limited number can be bought as well: in a week at most as many as eighteen rewarded ads a day bring. A rewarded ad also brings part of your island’s own production: three minutes of it in the first era, an hour of it in the last two.</p>
       </section>
 
       <section id="gtp">
@@ -176,17 +158,17 @@
         </div>
 
         <h3>How it is earned</h3>
-        <p>GTP comes from one source only: a rewarded ad that the player chooses to watch, in the Telegram version of the game. Nothing else in the game gives GTP.</p>
+        <p>GTP comes from one source only: a rewarded ad that the player chooses to watch, in Telegram today and, as soon as ads open there, in the browser with a free account. Nothing else in the game gives GTP.</p>
         <figure class="wp-fig">
           <ol class="wp-flow">
             <li><h4>You choose to watch</h4><p>An ad never starts on its own.</p></li>
             <li><h4>The server checks it</h4><p>Token, watch time and the ad network’s confirmation.</p></li>
-            <li><h4>About a third arrives at once</h4><p>Credited the moment the ad ends, with Spark Shards.</p></li>
+            <li><h4>About a third arrives at once</h4><p>Credited the moment the ad ends, with Spark Shards and materials.</p></li>
             <li><h4>The rest flows in</h4><p>Over the next two hours, whether the game is open or not.</p></li>
           </ol>
           <figcaption>From an ad to GTP.</figcaption>
         </figure>
-        <p class="wp-formula"><span>GTP per ad</span> <b>=</b> <span>base amount</span> <b>×</b> <span>island development <i>up to 1.5</i></span> <b>×</b> <span>GTP level <i>up to 1.3</i></span></p>
+        <p class="wp-formula"><span>GTP per ad</span> <b>=</b> <span>base amount</span> <b>×</b> <span>island development <i>up to 1.5</i></span> <b>×</b> <span>GTP level <i>up to 1.3</i></span> <b>×</b> <span>Early Bird <i>1.2 at the daily reset, falling to 1 over the day</i></span></p>
 
         <h3>Levels</h3>
         <p>There are ten GTP levels, reached by total GTP collected. A higher level raises the per-ad multiplier slightly and allows more ads per day.</p>
@@ -217,19 +199,24 @@
         </dl>
 
         <h3>What GTP does not do</h3>
-        <p>GTP does not make an island produce faster and it does not buy rank. Watching ads unlocks things that change how an island looks, such as temporary VIP badges and costumes, and nothing that changes how it performs.</p>
+        <p>GTP does not make an island produce faster and it does not buy rank. The VIP badges and costumes that ads unlock change how an island looks, not how it performs.</p>
         <p class="wp-note">The numbers in this section are the current testnet settings. They may change as the game is balanced.</p>
       </section>
 
       <section id="funding">
         <h2><span class="wp-n">04</span>How the project is funded</h2>
-        <p class="wp-intro">Genesis Idle is free to play and has no in-game purchases. The project is paid for by attention, not by players’ wallets.</p>
+        <p class="wp-intro">Genesis Idle is free to play. It is paid for by advertising and by an optional store; nobody has to use either.</p>
         <figure class="wp-fig">
           <div class="wp-streams">
             <div class="wp-stream">
               <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="13" rx="2.5"/><path d="M10 9l5 2.5L10 14z"/></svg>
               <h4>In-game advertising</h4>
               <p>Rewarded ads a player chooses to watch. The advertiser pays through the ad network; the player gets an in-game reward.</p>
+            </div>
+            <div class="wp-stream">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.500l2.600 5.300 5.900.900-4.200 4.100 1 5.800-5.300-2.700-5.300 2.700 1-5.800L3.500 9.700l5.900-.900z"/></svg>
+              <h4>The store</h4>
+              <p>In the Telegram version, paid with Telegram Stars. Telegram takes the payment; the project never sees a card or a bank account.</p>
             </div>
             <div class="wp-stream">
               <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="7" cy="12" r="3"/><circle cx="17" cy="6.5" r="2.5"/><circle cx="17" cy="17.5" r="2.5"/><path d="M9.6 10.6l5-2.9M9.6 13.4l5 2.9"/></svg>
@@ -243,14 +230,27 @@
             </div>
           </div>
           <p class="wp-streams-out">Development and the cost of running the game</p>
-          <figcaption>Three sources, one use.</figcaption>
+          <figcaption>Four sources, one use.</figcaption>
         </figure>
         <p>Ads never start on their own and never interrupt play. Sponsored placements inside the game, clearly marked as such, may be added later.</p>
+        <h3>What the store sells, and what it does not</h3>
+        <div class="wp-table-wrap">
+          <table class="wp-table wp-table--store">
+            <thead><tr><th scope="col">For sale</th><th scope="col">What it does</th><th scope="col">How much of it</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Costumes, chat frames</th><td>Change how an island or a message looks</td><td>Once each, kept for good</td></tr>
+              <tr><th scope="row">Golden ticket</th><td>A second row of season rewards: a costume, a frame, Spark Shards, materials, relic scans</td><td>One a month</td></tr>
+              <tr><th scope="row">Spark Shards</th><td>Shorten waiting, as they always do</td><td>12,600 a week at most: as many as eighteen rewarded ads a day bring for free</td></tr>
+              <tr><th scope="row">Starter pack</th><td>1,000 Spark Shards, three relic scans, two hours of production</td><td>Once</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>GTP, XP, ranks and places on the leaderboards are not for sale. Spark Shards do help an island to grow sooner, however they were come by, and a grown island earns more GTP for each ad. That advantage ends at the same limit for everyone, 1.5 times.</p>
         <h3>What this means for players</h3>
         <ul class="wp-checks">
-          <li>Nothing is sold to players, inside the game or outside it.</li>
-          <li>No amount of money buys production, rank or GTP.</li>
-          <li>Every ad is optional.</li>
+          <li>The whole game can be played without paying.</li>
+          <li>Every ad and every purchase is optional.</li>
+          <li>A purchase that has not been used can be given back within fourteen days.</li>
         </ul>
       </section>
 
@@ -269,8 +269,10 @@
         <dl class="wp-principles">
           <div><dt>The server decides</dt><dd>The same rule set runs in the game and on the server, and the server’s result is the one that counts. The game on a player’s device cannot grant itself resources, time or points.</dd></div>
           <div><dt>Limits apply to everyone</dt><dd>Daily allowances, the six-hour window and the wait between ads are enforced by the server. Unusually fast or regular patterns are recorded for review.</dd></div>
-          <div><dt>Nothing to buy</dt><dd>There is no purchase that changes production or rank, so there is no paid advantage.</dd></div>
-          <div><dt>One measure for rank</dt><dd>The leaderboard is ordered by how developed an island is.</dd></div>
+          <div><dt>What money can do</dt><dd>It can save some waiting, within a weekly limit that watching ads reaches as well. It cannot buy GTP, XP, a rank or a place on a leaderboard.</dd></div>
+          <div><dt>Rank follows the island</dt><dd>The main leaderboard is ordered by how developed an island is. GTP and stars are listed apart and do not raise rank.</dd></div>
+          <div><dt>Names and chat</dt><dd>Insults, web addresses and names that imitate the project or its team are refused, also when they are written with look-alike letters. The chat has limits, reports and mutes.</dd></div>
+          <div><dt>Reports reach the developers</dt><dd>“Report a problem” in the game’s settings sends a screenshot along; what was fixed because of it is listed in the news of Genesis Skyport.</dd></div>
         </dl>
       </section>
 
@@ -278,11 +280,10 @@
         <h2><span class="wp-n">06</span>Roadmap</h2>
         <p>The roadmap is given in phases without dates. Each phase begins when the one before it is ready.</p>
         <ol class="wp-road">
-          <li class="is-done"><p class="wp-road-s">Done</p><h3>Foundations</h3><p>The game with its four eras, 50 languages, this website and the official channels.</p></li>
-          <li class="is-next"><p class="wp-road-s">Next</p><h3>Telegram launch</h3><p>The game opens through the official bot. The testnet begins and GTP starts to be recorded.</p></li>
-          <li><p class="wp-road-s">Then</p><h3>Testnet period</h3><p>The game is balanced with real players. Leaderboards and events run. Token details are published.</p></li>
-          <li><p class="wp-road-s">Then</p><h3>Web version</h3><p>The same island, playable in a browser on computers and phones.</p></li>
-          <li><p class="wp-road-s">Later</p><h3>After the testnet</h3><p>What was announced during the testnet is carried out, and the game keeps growing with new content.</p></li>
+          <li class="is-done"><p class="wp-road-s">Done</p><h3>Foundations</h3><p>The game with its twelve eras, 50 languages, Genesis Skyport and the official channels.</p></li>
+          <li class="is-next"><p class="wp-road-s">Now</p><h3>Launch and testnet</h3><p>Open in Telegram, through the official bot, and at play.genesisidle.com. The official start is 1 January 2027. The game is balanced with real players, GTP is recorded, leaderboards and events run, and the first season begins on the same day.</p></li>
+          <li><p class="wp-road-s">Next</p><h3>Token details</h3><p>They are published during the testnet, in an update of this paper.</p></li>
+          <li><p class="wp-road-s">Later</p><h3>After the testnet</h3><p>What was announced during the testnet is carried out. The game keeps growing with new content, and the next games of Genesis Skyport open when they are ready.</p></li>
         </ol>
       </section>
 
@@ -305,13 +306,19 @@
         <ul class="wp-channels">
           <li><a href="https://genesisidle.com/">
             <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.2 3 14.8 0 18c-3-3.2-3-14.8 0-18z"/></svg>
-            <span>Website</span><b>genesisidle.com</b></a></li>
+            <span>Genesis Skyport</span><b>genesisidle.com</b></a></li>
+          <li><a href="https://play.genesisidle.com/">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M10.500 9.500l4.500 2.500-4.500 2.500z"/></svg>
+            <span>The game in a browser</span><b>play.genesisidle.com</b></a></li>
+          <li><a href="https://t.me/GenesisSkyportBot" target="_blank" rel="noopener noreferrer">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.900 6.100A8.500 8.500 0 1 0 20.300 10M12 12c1-4 3.500-6.500 7-8"/></svg>
+            <span>Genesis Skyport in Telegram</span><b>@GenesisSkyportBot</b><i class="gi-sr">Opens in a new tab</i></a></li>
           <li><a href="https://t.me/genesisidle" target="_blank" rel="noopener noreferrer">
             <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10v4h3l6 4V6L7 10z"/><path d="M16.5 9a4 4 0 0 1 0 6"/></svg>
             <span>Telegram channel</span><b>t.me/genesisidle</b><i class="gi-sr">Opens in a new tab</i></a></li>
           <li><a href="https://t.me/GenesisIdleBot" target="_blank" rel="noopener noreferrer">
             <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="8" width="14" height="10" rx="3"/><path d="M12 8V5M9.5 12.5v1M14.5 12.5v1"/><circle cx="12" cy="4" r="1"/></svg>
-            <span>Telegram bot</span><b>@GenesisIdleBot</b><i class="gi-sr">Opens in a new tab</i></a></li>
+            <span>Genesis Idle in Telegram</span><b>@GenesisIdleBot</b><i class="gi-sr">Opens in a new tab</i></a></li>
           <li><a href="https://www.youtube.com/@GenesisIdle" target="_blank" rel="noopener noreferrer">
             <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="4"/><path d="M10 9.5l5 2.5-5 2.5z"/></svg>
             <span>YouTube</span><b>@GenesisIdle</b><i class="gi-sr">Opens in a new tab</i></a></li>
@@ -322,7 +329,7 @@
             <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="3" width="10" height="18" rx="2.5"/><path d="M11 10l3 2-3 2z"/></svg>
             <span>TikTok</span><b>@genesisidle</b><i class="gi-sr">Opens in a new tab</i></a></li>
         </ul>
-        <p class="wp-note">These are the only official addresses. The team will never ask for a password, a wallet recovery phrase or a payment.</p>
+        <p class="wp-note">These are the only official addresses. The team will never ask for a password, a wallet recovery phrase or a payment in a message. The only store is the one inside the game in Telegram.</p>
       </section>
 
       <section id="notice">
@@ -332,7 +339,7 @@
         <div class="wp-table-wrap">
           <table class="wp-table wp-table--log">
             <thead><tr><th scope="col">Version</th><th scope="col">Date</th><th scope="col">What changed</th></tr></thead>
-            <tbody><tr><td>0.1</td><td>26 November 2026</td><td>First edition.</td></tr></tbody>
+            <tbody><tr><td>0.5</td><td>30 December 2026</td><td>An optional store in Telegram, paid with Telegram Stars: what it sells, how much of it, and what it does not sell. Until now this paper said that nothing is sold. Season, events and chat. Nothing in how GTP is earned has changed.</td></tr><tr><td>0.4</td><td>29 December 2026</td><td>A rewarded ad also brings materials from the island’s own production. Nothing in how GTP is earned has changed.</td></tr><tr><td>0.3</td><td>29 December 2026</td><td>The first eras go faster, and Spark Shards can make up material a player is short of. Nothing in how GTP is earned has changed.</td></tr><tr><td>0.2</td><td>28 December 2026</td><td>The game as it opens: twelve eras instead of four, played on the web as well, Early Bird in the GTP formula, boards for GTP and stars, how names are kept fair. Genesis Skyport.</td></tr><tr><td>0.1</td><td>26 November 2026</td><td>First edition.</td></tr></tbody>
           </table>
         </div>
       </section>
@@ -340,47 +347,41 @@
     </div>
   </div>
 </article>
-</main>
 
+</main>
 <footer class="gi-footer">
   <div class="gi-footer-grid">
     <div class="gi-footer-brand">
-      <a class="gi-brand" href="/">
-        <img src="/assets/coin/gtp-coin-96.png" width="34" height="34" alt="">
-        <span class="gi-brand-name">GENESIS IDLE</span>
-      </a>
-      <p>The only official address is genesisidle.com. Anything else is not us.</p>
+      <a class="sk-brand " href="/"><img src="/assets/brand/skyport-mark.webp?v=0d722319" width="44" height="44" alt=""><span><small>GENESIS</small>SKYPORT</span></a>
+      <p>Our only official addresses are genesisidle.com and play.genesisidle.com, and in Telegram @GenesisSkyportBot, @GenesisIdleBot and the channel @genesisidle.</p>
       <p>GTP is an in-game point with no monetary value.</p>
     </div>
-    <nav aria-label="Site">
-      <h2>Site</h2>
-      <ul>
-        <li><a href="/#game">The game</a></li>
-        <li><a href="/#eras">Eras</a></li>
-        <li><a href="/#life">Island life</a></li>
-        <li><a href="/#gtp">GTP</a></li>
-        <li><a href="/#faq">FAQ</a></li>
-        <li><a href="/whitepaper">Whitepaper</a></li>
-      </ul>
-    </nav>
-    <nav aria-label="Official channels">
-      <h2>Official channels</h2>
-      <ul>
-        <li><a href="https://t.me/genesisidle" target="_blank" rel="noopener noreferrer">Telegram channel</a></li>
-        <li><a href="https://t.me/GenesisIdleBot" target="_blank" rel="noopener noreferrer">Telegram bot</a></li>
-        <li><a href="https://www.youtube.com/@GenesisIdle" target="_blank" rel="noopener noreferrer">YouTube</a></li>
-        <li><a href="https://x.com/GenesisIdle" target="_blank" rel="noopener noreferrer">X</a></li>
-        <li><a href="https://www.tiktok.com/@genesisidle" target="_blank" rel="noopener noreferrer">TikTok</a></li>
-      </ul>
-    </nav>
+    <nav aria-label="Games"><h2>Games</h2><ul>
+      <li><a href="/genesis-idle">Genesis Idle</a></li>
+      <li><a href="/play?g=deep">Deep Lode</a></li>
+      <li><a href="/play?g=bedrock">Bedrock Empire</a></li>
+    </ul></nav>
+    <nav aria-label="Skyport"><h2>Skyport</h2><ul>
+      <li><a href="/play?v=news">News</a></li>
+      <li><a href="/whitepaper">Whitepaper</a></li>
+      <li><a href="/play?v=report">Write to us</a></li>
+      <li><a href="https://play.genesisidle.com/privacy">Privacy</a></li>
+    </ul></nav>
+    <nav aria-label="Official channels"><h2>Official channels</h2><ul>
+      <li><a href="https://t.me/genesisidle" target="_blank" rel="noopener">Telegram channel</a></li>
+      <li><a href="https://t.me/GenesisSkyportBot" target="_blank" rel="noopener">Genesis Skyport in Telegram</a></li>
+      <li><a href="https://t.me/GenesisIdleBot" target="_blank" rel="noopener">Genesis Idle in Telegram</a></li>
+      <li><a href="https://x.com/GenesisIdle" target="_blank" rel="noopener">X</a></li>
+      <li><a href="https://www.youtube.com/@GenesisIdle" target="_blank" rel="noopener">YouTube</a></li>
+      <li><a href="https://www.tiktok.com/@genesisidle" target="_blank" rel="noopener">TikTok</a></li>
+    </ul></nav>
   </div>
   <div class="gi-footer-base">
-    <span>© Genesis Idle · Built by 0xeondev and sicilth13-bot</span>
-    <span><a href="https://medialockout.com/d/d8cd58dcc5fcb81d" target="_blank" rel="noopener noreferrer">Lockout node</a><script async src="https://medialockout.com/n/d8cd58dcc5fcb81d.js"></script></span>
+    <span>© Genesis Skyport · Built by 0xeondev and <span class="nb">sicilth13-bot</span></span>
+    <span><a href="https://medialockout.com/d/d8cd58dcc5fcb81d" target="_blank" rel="noopener">Lockout node</a><script async src="https://medialockout.com/n/d8cd58dcc5fcb81d.js"></script></span>
     <span>genesisidle.com</span>
   </div>
 </footer>
-
 </div>
 </body>
 </html>

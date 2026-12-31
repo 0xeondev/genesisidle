@@ -1,7 +1,7 @@
 {
   // Cloudflare Workers static-assets configuration for genesisidle.com.
   "name": "genesisidle",
-  // Pinned so that Wrangler cannot deploy to any other account.
+  // Which account it belongs to is not written here: Wrangler takes it from CLOUDFLARE_ACCOUNT_ID.
   "compatibility_date": "2026-11-19",
   "workers_dev": true,
   "preview_urls": true,

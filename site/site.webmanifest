@@ -1,13 +1,20 @@
 {
-  "name": "Genesis Idle",
-  "short_name": "Genesis Idle",
-  "description": "An idle civilization builder. From a single spark, a civilization.",
-  "start_url": "/",
-  "display": "browser",
+  "id": "/play",
+  "name": "Genesis Skyport",
+  "short_name": "Skyport",
+  "description": "All our games in one place. Genesis Idle is open.",
+  "start_url": "/play",
+  "scope": "/",
+  "display": "standalone",
   "background_color": "#04050c",
   "theme_color": "#04050c",
+  "categories": ["games"],
   "icons": [
     { "src": "/icon-192.png", "sizes": "192x192", "type": "image/png" },
-    { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png" }
+    { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "/icon-512m.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "Genesis Idle", "url": "https://genesisidle.com/play?g=idle" }
   ]
 }

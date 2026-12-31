@@ -1,4 +1,3 @@
-/* Genesis Idle — site behaviour. No dependencies. */
 (function () {
   'use strict';
 
@@ -18,9 +17,6 @@
     };
   }
 
-  /* Cookie-free event hook. Sends to Plausible or Umami if either is on the
-     page; always dispatches a "gi:track" DOM event for anything else. */
-
   /* ---------------- Header: stuck state, menu, active section ---------------- */
   function initHeader() {
     var header = $('.gi-header');
@@ -34,7 +30,7 @@
       header.classList.toggle('is-open', open);
       if (btn) {
         btn.setAttribute('aria-expanded', open ? 'true' : 'false');
-        btn.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+        btn.setAttribute('aria-label', btn.getAttribute(open ? 'data-shut' : 'data-open'));
       }
     }
     if (btn) {
@@ -143,8 +139,70 @@
     $$('[data-print]').forEach(function (b) { b.addEventListener('click', function () { window.print(); }); });
   }
 
+  /* ---------------- A language that was chosen stays chosen (first.js) ---------------- */
+  function initLanguage() {
+    $$('[data-lang]').forEach(function (a) { a.addEventListener('click', function () { try { localStorage.setItem('sky:lang', a.getAttribute('data-lang')); } catch (e) { /* for this visit */ } a.href = a.getAttribute('href').split('#')[0] + location.hash; }); });
+  }
+
+  /* ---------------- Which of our links brought somebody (genesisidle.com/?from=youtube) goes along from page to page and into the game, which counts it by day (server/src/field.js). Nothing is kept here ---------------- */
+  function initFrom() {
+    var said = (/[?&](?:from|utm_source)=([\w-]{1,16})(?=[&#]|$)/.exec(location.search) || [])[1] || '', q = said || 'site';
+    $$('a[href]').forEach(function (a) {
+      var u = a.getAttribute('href'), p = u.split('#');
+      if (u === 'https://t.me/GenesisIdleBot/play') { a.setAttribute('href', u + '?startapp=' + q); }
+      else if (u === 'https://play.genesisidle.com/') { a.setAttribute('href', u + '?from=' + q); }
+      else if (said && /^\/(?!assets\/|\/)[^.]*$/.test(p[0])) { a.setAttribute('href', p[0] + (p[0].indexOf('?') < 0 ? '?' : '&') + 'from=' + said + (p.length > 1 ? '#' + p[1] : '')); }
+    });
+  }
+
+  /* ---------------- The launcher is fetched before anybody presses Play ---------------- */
+  function initLaunch() {
+    var done = false, ahead = function () { if (done) return; done = true; var l = doc.createElement('link'); l.rel = 'prefetch'; l.href = ($('[data-launch]') && $('[data-launch]').getAttribute('href')) || '/play'; doc.head.appendChild(l); };
+    $$('[data-launch]').forEach(function (a) { ['pointerenter', 'touchstart', 'focus'].forEach(function (k) { a.addEventListener(k, ahead, { passive: true, once: true }); }); });
+    window.addEventListener('load', function () { setTimeout(ahead, 2500); });
+  }
+
+  /* ---------------- The island through its twelve eras: one picture fades into the next while somebody watches; the rail, the arrow keys and a swipe go to any era ---------------- */
+  function initEras() {
+    $$('[data-eras]').forEach(function (box) {
+      var view = $('.sk-eras-view', box), now = $('.sk-eras-now', box), rail = $$('.sk-eras-rail button', box), full = box.classList.contains('sk-eras--full'), words = JSON.parse(box.getAttribute('data-words')), first = $('img', view), sizes = first.sizes, at = 0, timer = 0, near = false, rest = 0, calm = window.matchMedia('(prefers-reduced-motion: reduce)').matches, turn = 0;
+      function load(i, ok) { var m = new Image(); m.decoding = 'async'; m.alt = $('span', rail[i]).textContent; m.sizes = sizes; m.onload = function () { ok && ok(m); }; m.srcset = rail[i].getAttribute('data-set'); return m; }
+      function mark() {
+        rail.forEach(function (b, i) { b.classList.toggle('was', i <= at); b.classList.toggle('at', i === at); if (i === at) b.setAttribute('aria-current', 'true'); else b.removeAttribute('aria-current'); });
+        var b = rail[at]; $('b', now).textContent = $('span', b).textContent; $('span', now).textContent = full ? words.core + ': ' + b.getAttribute('data-core') + ' \u00b7 ' + words.levels.replace('{a}', b.getAttribute('data-a')).replace('{b}', b.getAttribute('data-b')) : words.era.replace('{n}', at + 1);
+      }
+      function to(i) {
+        i = (i + 12) % 12; if (i === at) return; at = i; mark(); var mine = ++turn;
+        load(i, function (m) {
+          if (mine !== turn) return; m.className = 'is-new'; view.appendChild(m); void m.offsetWidth; m.className = '';
+          setTimeout(function () { $$('img', view).forEach(function (o) { if (o !== m && !o.classList.contains('is-new') && view.lastChild === m) o.remove(); }); }, 900); if (near) load((at + 1) % 12);
+        });
+      }
+      function tick() { clearTimeout(timer); if (calm) return; timer = setTimeout(function () { if (near && !doc.hidden && Date.now() > rest) to(at + 1); tick(); }, 2700); }
+      function by(i, focus) { rest = Date.now() + 20000; now.setAttribute('aria-live', 'polite'); to(i); if (focus) rail[(i + 12) % 12].focus(); }
+      rail.forEach(function (b, i) { b.addEventListener('click', function () { by(i); }); b.addEventListener('keydown', function (e) { if (e.key === 'ArrowRight' || e.key === 'ArrowLeft') { e.preventDefault(); by(at + (e.key === 'ArrowRight' ? 1 : -1), true); } }); });
+      var x0 = null; view.addEventListener('pointerdown', function (e) { x0 = e.clientX; }); window.addEventListener('pointerup', function (e) { if (x0 === null) return; var d = e.clientX - x0; x0 = null; if (Math.abs(d) > 36) by(at + (d < 0 ? 1 : -1)); }); view.addEventListener('dragstart', function (e) { e.preventDefault(); });
+      mark(); if ('IntersectionObserver' in window) new IntersectionObserver(function (en) { var was = near; near = en[0].isIntersecting; if (near && !was) { load((at + 1) % 12); tick(); } if (!near) clearTimeout(timer); }, { threshold: .35 }).observe(view); else { near = true; tick(); }
+    });
+  }
+
+  /* ---------------- The film: nothing of it is fetched before somebody wants to see it; one round button over its picture starts it (without script: the player's own) ---------------- */
+  function initFilm() {
+    $$('[data-film]').forEach(function (box) {
+      var v = $('video', box), b = $('button', box); if (!v.play || !v.canPlayType('video/mp4')) return; b.hidden = false; v.controls = false;
+      function go() { b.hidden = true; v.controls = true; }
+      b.addEventListener('click', function () { go(); var p = v.play(); if (p && p.catch) p.catch(function () {}); v.focus(); }); v.addEventListener('play', go); v.addEventListener('click', function () { if (!v.controls) b.click(); });
+      v.addEventListener('ended', function () { v.controls = false; v.load(); b.hidden = false; });
+    });
+  }
+
   function init() {
+    initFrom();
     initHeader();
+    initLanguage();
+    initLaunch();
+    initEras();
+    initFilm();
     initLights();
     initPausing();
     initPaper();
