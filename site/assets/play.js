@@ -20,7 +20,7 @@
   var esc = function (s) { return String(s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); };
   var pic = function (n) { return (window.HUB_IMG && window.HUB_IMG[n]) || '/assets/' + n + '.webp' + H.stamp; }, game = function (id) { return H.games.filter(function (g) { return g.id === id; })[0]; };
   var ICON = { games: '<rect x="4" y="5" width="7" height="14" rx="2"/><rect x="13" y="5" width="7" height="6" rx="2"/><rect x="13" y="13" width="7" height="6" rx="2"/>', news: '<path d="M5 5h11v14H7a2 2 0 0 1-2-2z"/><path d="M16 9h3v8a2 2 0 0 1-2 2M8 9h5M8 12.500h5"/>', project: '<circle cx="12" cy="12" r="8"/><path d="m14.800 9.200-1.700 3.900-3.900 1.700 1.700-3.900z"/>', report: '<path d="M5 6h14v10h-7l-4 3.500V16H5z"/><path d="M12 8.800v2.400M12 13.400v.1"/>',
-    back: '<path d="M14.500 5.500 8 12l6.500 6.500"/>', world: '<circle cx="12" cy="12" r="8"/><path d="M4 12h16M12 4c2.700 2.900 2.700 13.100 0 16-2.700-2.900-2.700-13.100 0-16z"/>', shut: '<path d="m6 6 12 12M18 6 6 18"/>', go: '<path d="M8 5.500v13l10.500-6.500z"/>', add: '<rect x="4" y="5" width="16" height="14" rx="3"/><path d="m5 16 4.500-4.500 3.500 3.500 2-2 4 4"/>' };
+    back: '<path d="M14.500 5.500 8 12l6.500 6.500"/>', world: '<circle cx="12" cy="12" r="8"/><path d="M4 12h16M12 4c2.700 2.900 2.700 13.100 0 16-2.700-2.900-2.700-13.100 0-16z"/>', shut: '<path d="m6 6 12 12M18 6 6 18"/>', go: '<path d="M8 5.500v13l10.500-6.500z"/>', tg: '<path d="M21.700 4.300 18.600 19.200c-.2 1-.9 1.300-1.700.800l-4.700-3.500-2.300 2.200c-.3.300-.5.500-1 .500l.300-4.800 8.800-7.900c.4-.3-.1-.5-.6-.2L6.500 13.200l-4.700-1.500c-1-.3-1-1 .2-1.500L20.400 3.100c.9-.3 1.600.2 1.300 1.200z"/>', add: '<rect x="4" y="5" width="16" height="14" rx="3"/><path d="m5 16 4.500-4.500 3.500 3.500 2-2 4 4"/>' };
   var svg = function (n) { return '<svg viewBox="0 0 24 24" aria-hidden="true" class="i-' + n + '">' + ICON[n] + '</svg>'; };
   var where = function () { var q = new URLSearchParams(L.search), h = L.hash.slice(1), g = game(LOOK ? h : q.get('g')), v = LOOK ? h : q.get('v'); return g ? { v: 'game', g: g } : { v: /^(news|project|report)$/.test(v) ? v : 'games' }; };
   var to = function (q) { if (LOOK) return '#' + (q ? q.split('=')[1] : 'games'); var p = new URLSearchParams(L.search); p.delete('v'); p.delete('g'); if (q) { var a = q.split('='); p.set(a[0], a[1]); } var s = p.toString(); return (s ? '?' + s : L.pathname) + (inTG ? L.hash : ''); };
@@ -32,10 +32,11 @@
   }
   function ways(g, big) {
     if (!g.open) return '<span class="tag">' + w('soon') + '</span>';
-    var a = function (way, text, why, first) { return '<a class="go' + (first ? '' : ' two') + '" href="' + via(g, way) + '"' + (LOOK || way === 'tg' ? ' target="_blank"' : '') + ' rel="noopener" data-play="' + g.id + '" data-way="' + way + '">' + (first ? svg('go') : '') + '<span>' + text + (big ? '<small>' + why + '</small>' : '') + '</span></a>'; };
-    if (inTG) return '<div class="ways">' + a('tg', w('play'), '', true) + '</div>';
-    var web = KEEP.get('sky:way:' + g.id) === 'web', t = a('tg', w('tg'), w('whyTg'), !web), b = a('web', w('web'), w('whyWeb'), web); return '<div class="ways">' + (web ? b + t : t + b) + '</div>';
+    var a = function (way, text, why, cls, icon) { return '<a class="go' + cls + '" href="' + via(g, way) + '"' + (LOOK || way === 'tg' ? ' target="_blank"' : '') + ' rel="noopener" data-play="' + g.id + '" data-way="' + way + '">' + svg(icon) + '<span>' + text + (big ? '<small>' + why + '</small>' : '') + '</span></a>'; };
+    if (inTG) return '<div class="ways">' + a('tg', w('play'), '', '', 'go') + '</div>' + groups(g);
+    return '<div class="ways">' + a('tg', w('tg'), w('whyTg'), ' blue', 'tg') + a('web', w('web'), w('whyWeb'), ' two', 'go') + '</div>' + (big ? groups(g) : '');
   }
+  function groups(g) { var l = (H.groups || []).filter(function (x) { return !x.g || x.g === g.id; }); return l.length ? '<div class="grps">' + l.map(function (x) { return '<a href="' + esc(x.url) + '" rel="noopener" target="_blank" data-out>' + svg('tg') + esc(x.name) + '</a>'; }).join('') + '</div>' : ''; }
   function card(g) {
     return '<article class="card rise' + (g.open ? ' open' : '') + (g.logo ? ' logo' : '') + '" style="--c:' + g.c + '" data-id="' + g.id + '"><picture><source media="(min-width:900px)" srcset="' + pic('cover/' + g.id + '-tall-860') + '">' + (g.card ? '<source media="(min-width:600px)" srcset="' + pic('cover/' + g.id + '-wide-1400') + '">' : '') + '<img src="' + pic(g.card || 'cover/' + g.id + '-wide-900') + '" alt=""></picture>' + link('g=' + g.id, '', 'hit', ' aria-label="' + esc(g.name) + '"')
       + '<div class="in"><h2>' + esc(g.name) + '</h2><p>' + esc(w(g.id)) + '</p>' + ways(g) + '</div></article>';
@@ -75,7 +76,7 @@
   var go = function (q) { if (LOOK) L.hash = to(q); else { history.pushState(null, '', to(q)); show(); } };
   addEventListener(LOOK ? 'hashchange' : 'popstate', function () { show(); });
   function play(g, way, el, e) {
-    KEEP.set('sky:way:' + g.id, way); if (tg && tg.HapticFeedback) try { tg.HapticFeedback.impactOccurred('medium'); } catch (x) { /* none */ }
+    if (tg && tg.HapticFeedback) try { tg.HapticFeedback.impactOccurred('medium'); } catch (x) { /* none */ }
     if (inTG) { e.preventDefault(); if (tg && tg.openTelegramLink) tg.openTelegramLink(via(g, 'tg')); else L.href = via(g, 'tg'); return; }
     if (LOOK || way !== 'web' || e.ctrlKey || e.metaKey || e.shiftKey || e.button) return;
     var c = el.closest('.card,.game'), p = c && (c.querySelector('picture img')); if (!p) return; e.preventDefault();
