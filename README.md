@@ -17,7 +17,7 @@
 
 <p align="center">
   <a href="https://genesisidle.com/?from=github">Website</a> &nbsp;·&nbsp;
-  <a href="https://genesisidle.com/genesis-idle?from=github#film">Film</a> &nbsp;·&nbsp;
+  <a href="https://genesisidle.com/genesis-idle?from=github">Genesis Idle</a> &nbsp;·&nbsp;
   <a href="https://genesisidle.com/whitepaper?from=github">Whitepaper</a> &nbsp;·&nbsp;
   <a href="CHANGELOG.md">What is new</a> &nbsp;·&nbsp;
   <a href="https://t.me/genesisidle">Telegram channel</a>
@@ -131,7 +131,7 @@ The same rules run in the game and on the server, and the server's result is the
 
 | Path | What it is |
 |---|---|
-| [`site/`](site) | The website [genesisidle.com](https://genesisidle.com/?from=github) as it is deployed: plain files, no framework. The film is left out because of its size. |
+| [`site/`](site) | The website [genesisidle.com](https://genesisidle.com/?from=github) as it is deployed: plain files, no framework. |
 | [`CHANGELOG.md`](CHANGELOG.md) | Everything players can notice, release by release. |
 | [`docs/`](docs) | The pictures on this page, and the licences of the fonts. |
 | [`wrangler.jsonc`](wrangler.jsonc) | How the website is served on Cloudflare. |

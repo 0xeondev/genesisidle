@@ -28,7 +28,7 @@
 
   function top(v) {
     return '<header class="top"><a class="brand" href="' + (inTG || LOOK ? esc(to('')) + '" data-to="' : (lang === 'tr' ? '/tr/' : '/')) + '" aria-label="Genesis Skyport"><img src="' + pic('brand/skyport-mark') + '" alt="" width="46" height="46"><span><small>GENESIS</small>SKYPORT</span></a><nav class="nav">'
-      + ['games', 'news', 'project', 'report'].map(function (k) { return link(k === 'games' ? '' : 'v=' + k, svg(k) + '<span>' + w(k === 'report' ? 'tell' : k) + '</span>', '', k === v || (k === 'games' && v === 'game') ? ' aria-current="page"' : ''); }).join('') + '</nav><button class="lang" type="button" data-langs aria-label="' + esc(w('language')) + '">' + svg('world') + '<span>' + lang.slice(0, 2).toUpperCase() + '</span></button></header>';
+      + ['games', 'news', 'project', 'report'].map(function (k) { return link(k === 'games' ? '' : 'v=' + k, svg(k) + '<span>' + w(k === 'report' ? 'tell' : k) + '</span>', '', k === v || (k === 'games' && v === 'game') ? ' aria-current="page"' : ''); }).join('') + '</nav>' + (H.langs.length > 1 ? '<button class="lang" type="button" data-langs aria-label="' + esc(w('language')) + '">' + svg('world') + '<span>' + lang.slice(0, 2).toUpperCase() + '</span></button>' : '') + '</header>';
   }
   function ways(g, big) {
     if (!g.open) return '<span class="tag">' + w('soon') + '</span>';

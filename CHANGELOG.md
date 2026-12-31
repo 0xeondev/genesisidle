@@ -1,6 +1,6 @@
 # What is new
 
-Everything players can notice, newest first. The same list, in Turkish as well, is on [Genesis Skyport](https://genesisidle.com/play?v=news). Many of the fixes began with a report from a player: thank you.
+Everything players can notice, newest first. The same list is on [Genesis Skyport](https://genesisidle.com/play?v=news). Many of the fixes began with a report from a player: thank you.
 
 ## 31 December 2026
 
