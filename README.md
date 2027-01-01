@@ -20,7 +20,8 @@
   <a href="https://genesisidle.com/genesis-idle?from=github">Genesis Idle</a> &nbsp;·&nbsp;
   <a href="https://genesisidle.com/whitepaper?from=github">Whitepaper</a> &nbsp;·&nbsp;
   <a href="CHANGELOG.md">What is new</a> &nbsp;·&nbsp;
-  <a href="https://t.me/genesisidle">Telegram channel</a>
+  <a href="https://t.me/genesisidle">Telegram channel</a> &nbsp;·&nbsp;
+  <a href="https://t.me/GenesisSkyPortChat">Chat with players</a>
 </p>
 
 > **Status:** open since 1 January 2027. The first season has begun.
@@ -69,6 +70,7 @@ Three times on the way the island itself grows. After the last era the game does
 - **Islands to visit.** Tour other players' islands, leave them a star, and wake the Echo Isles drifting around your own.
 - **Pets, decorations and costumes.** They change how your island looks, never how it performs.
 - **Chat.** One room for the whole world and one for each language.
+- **A community in Telegram.** A news channel for every game and one chat for all players. Joining them is a quest with a reward.
 
 <p align="center">
   <img src="docs/phone.jpg" alt="Genesis Idle on a phone: the island, the build menu, an upgrade of the core that opens a new era, and the winter gift" width="100%">
@@ -87,14 +89,15 @@ Everybody who plays before 1 February 2027 gets the **Winter** costume and keeps
 GTP stands for Genesis Testnet Point. It is a point in the game that records how much you have taken part during the testnet.
 
 - **It has no monetary value.** It is not a token, it is not for sale, and it cannot be transferred.
-- **It comes only from rewarded ads you choose to watch**: in Telegram today, and in the browser with a free account as soon as ads open there. No ad ever starts by itself.
+- **It comes from rewarded ads you choose to watch**, in Telegram or with a free account in the browser. No ad ever starts by itself.
+- **Joining us on Telegram brings a little as well**: 10 GTP, once, for each of our four channels and the chat group. Ads and GTP are for people of 18 and older.
 - **It does not buy a lead.** It makes nothing faster and it does not raise your rank.
 
 Everything else about it, the limits and the formula included, is in the [whitepaper](https://genesisidle.com/whitepaper?from=github). Nothing in this repository is financial advice or an offer of any kind.
 
 ## Fair play
 
-The same rules run in the game and on the server, and the server's result is the one that counts: a device cannot grant itself time, materials or points. A reward for an ad is given only when the ad network confirms it to the server directly. GTP, XP, ranks and places on the leaderboards are never for sale.
+The same rules run in the game and on the server, and the server's result is the one that counts: a device cannot grant itself time, materials or points. A reward for an ad needs a single-use token, enough watch time and the ad network's word, and every day has its limits. GTP, XP, ranks and places on the leaderboards are never for sale.
 
 ## Roadmap
 
@@ -113,9 +116,11 @@ The same rules run in the game and on the server, and the server's result is the
 | The game in the browser | [play.genesisidle.com](https://play.genesisidle.com/?from=github) |
 | The game in Telegram | [@GenesisIdleBot](https://t.me/GenesisIdleBot) |
 | Genesis Skyport in Telegram | [@GenesisSkyportBot](https://t.me/GenesisSkyportBot) |
-| Genesis Idle in Telegram | [t.me/genesisidle](https://t.me/genesisidle) |
-| Deep Ride in Telegram | [t.me/deepride](https://t.me/deepride), bot [@DeepRideBot](https://t.me/DeepRideBot) |
-| Bedrock Empire in Telegram | [t.me/bedrockempire](https://t.me/bedrockempire), bot [@BedrockEmpireBot](https://t.me/BedrockEmpireBot) |
+| News of all games | [t.me/GenesisSkyPort](https://t.me/GenesisSkyPort) |
+| Chat with players | [t.me/GenesisSkyPortChat](https://t.me/GenesisSkyPortChat) |
+| Genesis Idle news | [t.me/genesisidle](https://t.me/genesisidle) |
+| Deep Ride news | [t.me/deepride](https://t.me/deepride), bot [@DeepRideBot](https://t.me/DeepRideBot) |
+| Bedrock Empire news | [t.me/bedrockempire](https://t.me/bedrockempire), bot [@BedrockEmpireBot](https://t.me/BedrockEmpireBot) |
 | X | [@GenesisIdle](https://x.com/GenesisIdle) |
 | YouTube | [@GenesisIdle](https://www.youtube.com/@GenesisIdle) |
 | TikTok | [@genesisidle](https://www.tiktok.com/@genesisidle) |

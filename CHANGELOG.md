@@ -2,6 +2,17 @@
 
 Everything players can notice, newest first. The same list is on [Genesis Skyport](https://genesisidle.com/play?v=news). Many of the fixes began with a report from a player: thank you.
 
+## 1 January 2027
+
+**New**
+
+- Meet us in Telegram: every game has its news channel, and there is one chat for all players. Join them from Community in your quests and get 100 Sparks and 10 GTP for each.
+
+**Fixed**
+
+- Signing up on a phone: the window stays open while you fetch the code from your mail.
+- The phone’s front camera no longer covers your food.
+
 ## 31 December 2026
 
 **New**

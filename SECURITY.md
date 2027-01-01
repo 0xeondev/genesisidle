@@ -15,7 +15,7 @@ Tell us what you did, what happened, and what somebody could do with it. A short
 
 - The game: `play.genesisidle.com` and `t.me/GenesisIdleBot/play`
 - The website: `genesisidle.com`
-- The bots: `@GenesisIdleBot` and `@GenesisSkyportBot`
+- The bots: `@GenesisIdleBot`, `@GenesisSkyportBot`, `@DeepRideBot` and `@BedrockEmpireBot`
 
 Of most interest: getting into somebody else's island or account, points or materials that were not earned, rewards without an ad, reading what other people wrote to us, scripts that run in another player's game.
 

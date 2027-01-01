@@ -33,10 +33,10 @@
   function ways(g, big) {
     if (!g.open) return '<span class="tag">' + w('soon') + '</span>';
     var a = function (way, text, why, cls, icon) { return '<a class="go' + cls + '" href="' + via(g, way) + '"' + (LOOK || way === 'tg' ? ' target="_blank"' : '') + ' rel="noopener" data-play="' + g.id + '" data-way="' + way + '">' + svg(icon) + '<span>' + text + (big ? '<small>' + why + '</small>' : '') + '</span></a>'; };
-    if (inTG) return '<div class="ways">' + a('tg', w('play'), '', '', 'go') + '</div>' + groups(g);
-    return '<div class="ways">' + a('tg', w('tg'), w('whyTg'), ' blue', 'tg') + a('web', w('web'), w('whyWeb'), ' two', 'go') + '</div>' + (big ? groups(g) : '');
+    if (inTG) return '<div class="ways">' + a('tg', w('play'), '', '', 'go') + '</div>' + groups(g, big);
+    return '<div class="ways">' + a('tg', w('tg'), w('whyTg'), ' blue', 'tg') + a('web', w('web'), w('whyWeb'), ' two', 'go') + '</div>' + (big ? groups(g, true) : '');
   }
-  function groups(g) { var l = (H.groups || []).filter(function (x) { return !x.g || x.g === g.id; }); return l.length ? '<div class="grps">' + l.map(function (x) { return '<a href="' + esc(x.url) + '" rel="noopener" target="_blank" data-out>' + svg('tg') + esc(x.name) + '</a>'; }).join('') + '</div>' : ''; }
+  function groups(g, all) { var l = (H.groups || []).filter(function (x) { return x.g ? g && x.g === g.id : all; }); return l.length ? '<div class="grps">' + l.map(function (x) { return '<a href="' + esc(x.url) + '" rel="noopener" target="_blank" data-out>' + svg('tg') + esc(x.name) + '</a>'; }).join('') + '</div>' : ''; }
   function card(g) {
     return '<article class="card rise' + (g.open ? ' open' : '') + (g.logo ? ' logo' : '') + '" style="--c:' + g.c + '" data-id="' + g.id + '"><picture><source media="(min-width:900px)" srcset="' + pic('cover/' + g.id + '-tall-860') + '">' + (g.card ? '<source media="(min-width:600px)" srcset="' + pic('cover/' + g.id + '-wide-1400') + '">' : '') + '<img src="' + pic(g.card || 'cover/' + g.id + '-wide-900') + '" alt=""></picture>' + link('g=' + g.id, '', 'hit', ' aria-label="' + esc(g.name) + '"')
       + '<div class="in"><h2>' + esc(g.name) + '</h2><p>' + esc(w(g.id)) + '</p>' + ways(g) + '</div></article>';
@@ -45,10 +45,10 @@
   function told() { var l = H.news.filter(function (n) { return n.told && n.k === 'fix'; }).slice(0, 4); return l.length ? '<section class="told"><h2>' + w('told') + '</h2><ul class="log">' + l.map(row).join('') + '</ul><p>' + link('v=news', w('allNews'), 'link') + '</p></section>' : ''; }
   var draft = { k: '', t: '', p: '' }; H.keep = function (d) { if (d && (d.t || d.k)) { draft = { k: d.k || '', t: d.t || '', p: '' }; show(true); } return { k: draft.k, t: draft.t }; };
   var views = {
-    games: function () { return '<main class="games">' + H.games.map(card).join('') + '</main><p class="more">' + w('more') + '</p>'; },
+    games: function () { return '<main class="games">' + H.games.map(card).join('') + '</main>' + groups(null, true) + '<p class="more">' + w('more') + '</p>'; },
     game: function (g) {
       return '<main>' + link('', svg('back') + w('games'), 'back') + '<div class="game" style="--c:' + g.c + '"><div class="cover rise' + (g.logo ? ' whole' : '') + '"><picture><source media="(max-width:899px)" srcset="' + pic('cover/' + g.id + '-wide-900') + '"><img src="' + pic('cover/' + g.id + '-tall-860') + '" alt=""></picture></div><div class="told-of"><h1>' + esc(g.name) + '</h1><p class="long">' + esc(w(g.id + 'Long')) + '</p><ul class="facts">' + g.facts.map(function (f) { return '<li>' + esc(w(f)) + '</li>'; }).join('') + (g.open ? '' : '<li>' + w('soon') + '</li>') + '</ul>'
-        + (g.open ? ways(g, true) : groups(g)) + '<div class="shots" style="--r:' + g.ratio + ';--n:' + (g.shots.length === 3 ? 3 : 2) + '">' + g.shots.map(function (s, i) { return '<button type="button" data-big="' + i + '" aria-label="' + esc(g.name) + ' ' + (i + 1) + '"><img src="' + pic(s) + '" alt="" loading="lazy"></button>'; }).join('') + '</div>' + (g.id === 'idle' && !inTG && !LOOK ? '<p class="page-link"><a class="link" href="/' + (lang === 'tr' ? 'tr/' : '') + 'genesis-idle">' + (H.project[lang] ? P().about : 'genesisidle.com/genesis-idle') + '</a></p>' : '') + '</div></div></main>';
+        + (g.open ? ways(g, true) : groups(g, true)) + '<div class="shots" style="--r:' + g.ratio + ';--n:' + (g.shots.length === 3 ? 3 : 2) + '">' + g.shots.map(function (s, i) { return '<button type="button" data-big="' + i + '" aria-label="' + esc(g.name) + ' ' + (i + 1) + '"><img src="' + pic(s) + '" alt="" loading="lazy"></button>'; }).join('') + '</div>' + (g.id === 'idle' && !inTG && !LOOK ? '<p class="page-link"><a class="link" href="/' + (lang === 'tr' ? 'tr/' : '') + 'genesis-idle">' + (H.project[lang] ? P().about : 'genesisidle.com/genesis-idle') + '</a></p>' : '') + '</div></div></main>';
     },
     news: function () {
       var h = '<main class="page"><h1>' + w('news') + '</h1>', day = null;
